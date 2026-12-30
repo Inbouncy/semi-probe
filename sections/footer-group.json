@@ -189,29 +189,18 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {
-                    "facebook": {
-                      "type": "icon",
-                      "name": "Facebook",
-                      "settings": {
-                        "icon": "facebook",
-                        "width": 24,
-                        "link": "https://semiprobe.com/",
-                        "open_in_new_tab": true
-                      }
-                    },
                     "linkedin": {
                       "type": "icon",
                       "name": "LinkedIn",
                       "settings": {
                         "icon": "linkedin",
                         "width": 24,
-                        "link": "https://semiprobe.com/",
+                        "link": "https://www.linkedin.com/company/semiprobe",
                         "open_in_new_tab": true
                       }
                     }
                   },
                   "block_order": [
-                    "facebook",
                     "linkedin"
                   ]
                 }
