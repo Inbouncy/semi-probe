@@ -16,7 +16,7 @@
       "type": "sp-product-area",
       "settings": {
         "column_gap": 24,
-        "inspection_label": "OPTICAL INSPECTION · TUNGSTEN TIP GEOMETRY",
+        "inspection_label": "OPTICAL INSPECTION · PROBE TIP GEOMETRY",
         "fig_label": "FIG 1.0 · BOX OF 10 PRECISION TIPS",
         "zoom_badge": "INSPECTION 3X ENLARGEMENT",
         "zoom_badge_touch": "PRESS & HOLD TO INSPECT · 3X",
@@ -28,12 +28,12 @@
         "next_label": "Next images",
         "thumb_label": "Show image [n]",
         "trace_1": "Consistent Tip Geometry",
-        "trace_2": "High-Grade Tungsten",
+        "trace_2": "Three Tip Materials",
         "trace_3": "Sold in Boxes of 10",
         "eyebrow": "PROBE TIPS",
         "chip": "[count] CONFIGURATIONS",
         "title_override": "Probe Tips",
-        "subtitle": "Tungsten probe tips for manipulators and positioners on probing systems.",
+        "subtitle": "Precision probe tips for manipulators and positioners on probing systems.",
         "price_suffix": "USD MSRP",
         "stock_label": "Ready to Assemble",
         "ships_label": "Ships in 2-3 Weeks",
@@ -41,7 +41,7 @@
         "model_label": "Model Series",
         "base_label": "Mounting Base",
         "arm_label": "Probe Arm Assembly",
-        "other_label": "Tip Radius",
+        "other_label": "Material & Tip Radius",
         "summary_title": "SELECTED CONFIGURATION",
         "summary_res_label": "Feature Resolution:",
         "summary_travel_label": "Travel (X,Y,Z):",
@@ -67,11 +67,11 @@
       "settings": {
         "eyebrow": "PRODUCT FAMILY",
         "heading": "Overview",
-        "body": "<p>Engineered for accuracy, durability, and compatibility with a wide range of probing systems, SemiProbe tungsten probe tips are built for precise electrical measurements and microcircuit testing. High-quality tungsten delivers hardness, conductivity and wear resistance for demanding work in semiconductor, microelectronics and materials research environments.</p><p>Each box contains 10 precision-milled probe tips, available in radii from 1 µm for high-resolution probing up to 25 µm for more robust testing. Please call or email SemiProbe if other materials or sizes are required.</p>",
+        "body": "<p>Engineered for accuracy, durability, and compatibility with a wide range of probing systems, SemiProbe probe tips are built for precise electrical measurements and microcircuit testing. Tips are available in three materials — tungsten, gold plated tungsten and beryllium copper — so the tip can be matched to the measurement and to the device under test. High-quality tungsten delivers hardness, conductivity and wear resistance for demanding work in semiconductor, microelectronics and materials research environments.</p><p>Each box contains 10 precision-milled probe tips, available in radii from 0.1 µm for high-resolution probing up to 50 µm for more robust testing. Please call or email SemiProbe if other materials or sizes are required.</p>",
         "spec_1_label": "Tip Material",
-        "spec_1_value": "High-Grade Tungsten",
+        "spec_1_value": "Tungsten · Gold Plated · BeCu",
         "spec_2_label": "Radii Available",
-        "spec_2_value": "1 µm to 25 µm",
+        "spec_2_value": "0.1 µm to 50 µm",
         "spec_3_label": "Pack Quantity",
         "spec_3_value": "Box of 10 Tips"
       }
@@ -81,12 +81,12 @@
       "settings": {
         "eyebrow": "ENGINEERING DATA",
         "heading": "Specifications",
-        "headline": "Showing the selected tip radius",
-        "note": "Choose a radius above. Each part number is a box of ten tips.",
+        "headline": "Showing the selected material and radius",
+        "note": "Choose a material and radius above. Each part number is a box of ten tips.",
         "change_label": "Change configuration ↑",
         "group_1_title": "PROBE TIP",
         "group_1_icon": "tune",
-        "group_1_rows": "Material: | High-grade tungsten | bold\nRadius: | Selected above | bold\nGeometry: | Precision-milled, consistent tip profile\nApplication: | DC and low-frequency probing\nDurability: | High hardness and wear resistance",
+        "group_1_rows": "Material: | Selected above | bold\nRadius: | Selected above | bold\nGeometry: | Precision-milled, consistent tip profile\nApplication: | DC and low-frequency probing\nDurability: | Varies by tip material",
         "group_2_title": "PACKAGING",
         "group_2_icon": "inventory",
         "group_2_rows": "Pack quantity: | Box of 10 probe tips | bold\nShipping weight: | 1 lb per box",
@@ -112,7 +112,7 @@
           "settings": {
             "tag": "GEOMETRY",
             "title": "START WITH FEATURE SIZE",
-            "description": "Match the tip radius to the smallest pad or trace you need to contact. Finer radii of 1 µm to 5 µm suit high-resolution probing on small structures; 10 µm to 25 µm give a more robust tip for bond pads and larger test structures."
+            "description": "Match the tip radius to the smallest pad or trace you need to contact. Finer radii of 0.1 µm to 5 µm suit high-resolution probing on small structures; 10 µm to 50 µm give a more robust tip for bond pads and larger test structures."
           }
         },
         "choosing_2": {
@@ -128,7 +128,7 @@
           "settings": {
             "tag": "MATERIALS",
             "title": "ASK IF YOU NEED SOMETHING ELSE",
-            "description": "The radii listed here are tungsten, which covers most DC and low-frequency probing. If your application calls for another material or a radius outside this range, contact SemiProbe and we will quote it."
+            "description": "Tungsten covers most DC and low-frequency probing and is offered from 0.1 µm to 50 µm; gold plated tungsten and beryllium copper are offered at 7 µm, 12.5 µm and 20 µm. If your application calls for another material or a radius outside this range, contact SemiProbe and we will quote it."
           }
         }
       },
@@ -156,14 +156,14 @@
           "type": "qa",
           "settings": {
             "question": "Which radius should I choose?",
-            "answer": "<p>Match the radius to the smallest feature you need to probe. Radii from 1 µm to 5 µm suit high-resolution work on small structures, while 10 µm to 25 µm give a more durable tip for bond pads and larger test structures. See the selection guidance above.</p>"
+            "answer": "<p>Match the radius to the smallest feature you need to probe. Radii from 0.1 µm to 5 µm suit high-resolution work on small structures, while 10 µm to 50 µm give a more durable tip for bond pads and larger test structures. See the selection guidance above.</p>"
           }
         },
         "faq_3": {
           "type": "qa",
           "settings": {
             "question": "Are other materials available?",
-            "answer": "<p>The tips listed here are high-grade tungsten. SemiProbe can supply other materials and sizes on request — call or email us with your application and we will quote it.</p>"
+            "answer": "<p>Tips are available in high-grade tungsten (0.1 µm to 50 µm), gold plated tungsten and beryllium copper (7 µm, 12.5 µm and 20 µm). SemiProbe can supply other materials and sizes on request — call or email us with your application and we will quote it.</p>"
           }
         },
         "faq_4": {
