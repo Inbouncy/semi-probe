@@ -206,7 +206,7 @@
                   "type": "text",
                   "name": "Stat",
                   "settings": {
-                    "text": "<p>8 Product Families · 57 Configurations</p>",
+                    "text": "<p>8 Product Families · 68 Configurations</p>",
                     "width": "fit-content",
                     "max_width": "none",
                     "alignment": "left",
@@ -482,7 +482,7 @@
               "settings": {
                 "image": "shopify://shop_images/3_coaxarm.jpg",
                 "title": "Probe Arms",
-                "configurations": "6 configurations",
+                "configurations": "7 configurations",
                 "description": "Connect the manipulator to the probe tip. Coaxial and triaxial in short and long versions, plus high frequency arms in West/East and North/South orientations.",
                 "link": "/products/probe-arms",
                 "button_label": "View Product"
@@ -494,7 +494,7 @@
               "settings": {
                 "image": "shopify://shop_images/StandardWaferChuck.jpg",
                 "title": "Wafer Chucks",
-                "configurations": "10 configurations",
+                "configurations": "11 configurations",
                 "description": "Non-thermal vacuum chucks that hold die, partial wafers and whole wafers. Standard concentric-ring and high frequency vacuum-hole patterns.",
                 "link": "/products/wafer-chucks",
                 "button_label": "View Product"
@@ -506,7 +506,7 @@
               "settings": {
                 "image": "shopify://shop_images/product-pic-2-1.webp",
                 "title": "Probe Tips",
-                "configurations": "8 configurations",
+                "configurations": "17 configurations",
                 "description": "Solid tungsten tips with consistent geometry for repeatable contact, for DC and low-frequency probing. Sold by the box.",
                 "link": "/products/probe-tips",
                 "button_label": "View Product"
