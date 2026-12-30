@@ -297,6 +297,7 @@
                   "name": "Support",
                   "settings": {
                     "menu": "sp-footer-support",
+                    "inactive_links": "Contact Us",
                     "heading": "SUPPORT",
                     "menu_spacing": 10,
                     "show_as_accordion": false,

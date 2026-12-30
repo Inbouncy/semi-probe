@@ -1,8 +1,10 @@
 {% comment %}
   SemiProbe fork of Horizon's menu block. One change, marked below: a
   `links_active` setting that renders the menu's items without an href, so a
-  column can be in place for review before its destinations exist. It defaults
-  to on, so this behaves exactly as Horizon's does until a block turns it off.
+  column can be in place for review before its destinations exist, and an
+  `inactive_links` list that does the same for named items while the rest of
+  the column stays live. Both default to leaving every link alone, so this
+  behaves exactly as Horizon's does until a block says otherwise.
 
   Everything else is Horizon's own and is left alone.
 {% endcomment %}
@@ -61,16 +63,40 @@
         {% if menu %}
           <ul class="list-unstyled">
             {% for link in menu.links %}
+              {%- liquid
+                comment
+                # SemiProbe: a link is live unless the whole column is switched
+                # off, or its own title is named in `inactive_links`. Matching
+                # is on the title rather than the URL because a menu item whose
+                # destination is still undecided is exactly the case this is
+                # for, and such an item has no URL worth matching. Compared
+                # case-insensitively and trimmed, so "Contact Us" and
+                # " contact us " both find the same item.
+                endcomment
+                assign link_live = block.settings.links_active
+                if link_live and block.settings.inactive_links != blank
+                  assign this_title = link.title | downcase | strip
+                  assign inactive_list = block.settings.inactive_links | downcase | split: ','
+                  for raw_title in inactive_list
+                    assign candidate = raw_title | strip
+                    if candidate == this_title
+                      assign link_live = false
+                      break
+                    endif
+                  endfor
+                endif
+              -%}
               <li class="menu__item {{ block.settings.link_preset }}">
                 {%- comment -%}
-                  SemiProbe: with `links_active` off, the link renders with no
-                  href. It keeps its classes and its hover, and keeps keyboard
-                  focus through tabindex, so the column looks and behaves the
-                  same -- it just has nowhere to go yet. The setting defaults
-                  to on, so every other menu block in the theme is untouched.
+                  SemiProbe: a link that is not live renders with no href. It
+                  keeps its classes and its hover, and keeps keyboard focus
+                  through tabindex, so the column looks and behaves the same --
+                  it just has nowhere to go yet. Both settings default to
+                  leaving links alone, so every other menu block in the theme
+                  is untouched.
                 {%- endcomment -%}
                 <a
-                  {% if block.settings.links_active %}
+                  {% if link_live %}
                     href="{{ link.url }}"
                   {% else %}
                     role="link"
@@ -162,6 +188,12 @@
       "label": "Links active",
       "info": "Turn off while this menu's destinations are still being decided: its items render without links but keep their styling and hover. Turn on to restore every link from the menu.",
       "default": true
+    },
+    {
+      "type": "text",
+      "id": "inactive_links",
+      "label": "Links to disable",
+      "info": "For when only some of this menu's destinations are undecided. Name those items by their title, separated by commas -- they render without links while every other item in the column stays live. Leave empty to disable none."
     },
     {
       "type": "link_list",
